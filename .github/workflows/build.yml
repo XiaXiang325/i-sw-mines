@@ -54,4 +54,4 @@ jobs:
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
           SONAR_HOST_URL: ${{ secrets.SONAR_HOST_URL }}
-        run: mvn -B verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar -Dsonar.projectKey=isarobeadot_i-sw-mines_2849e255-0224-4609-b9cc-18b4d0dab822 -Dsonar.projectName='i-sw-mines'
+        run: mvn -B verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar -Dsonar.projectKey=isarobeadot_i-sw-mines_4e19da43-fce0-4863-8ad3-f7f64471db48 -Dsonar.projectName='i-sw-mines'
