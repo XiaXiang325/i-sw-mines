@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>inaki.sw</groupId>
     <artifactId>mines</artifactId>
-    <version>2.6.1</version>
+    <version>3.0</version>
     <packaging>jar</packaging>
     <properties>
         <java.version>21</java.version>
@@ -30,8 +30,6 @@
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.16.0</version>
                 <configuration>
-                    <source>${java.version}</source>
-                    <target>${java.version}</target>
                     <release>${java.version}</release>
                 </configuration>
             </plugin>
@@ -141,10 +139,11 @@
             <scope>test</scope>
         </dependency>
 
+        <!-- https://github.com/isarobeadot/i-sw-lib/packages/3372914 -->
         <dependency>
             <groupId>inaki.sw</groupId>
             <artifactId>lib</artifactId>
-            <version>1.0</version>
+            <version>1.1</version>
         </dependency>
     </dependencies>
     <reporting>
